@@ -1,0 +1,196 @@
+<!DOCTYPE html>
+<html lang="fi">
+<head>
+<meta charset="UTF-8">
+<meta name="robots" content="noindex, nofollow">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Valtiatar Kaamos</title>
+<link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@400;600&family=Cormorant+Garamond:ital,wght@0,400;1,400&family=Inter:wght@300;400&display=swap" rel="stylesheet">
+<style>
+:root {
+  --bg: #070405;
+  --rose: #c995a8;
+  --text: #e6d0d8;
+  --dim: #9a8088;
+  --border: rgba(201,149,168,0.25);
+}
+* { margin:0; padding:0; box-sizing:border-box; }
+body {
+  background: var(--bg);
+  color: var(--text);
+  font-family: 'Inter', sans-serif;
+  font-weight: 300;
+  line-height: 1.7;
+}
+header {
+  padding: 1.5rem 4rem;
+  border-bottom: 1px solid var(--border);
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+.logo {
+  font-family: 'Cinzel', serif;
+  letter-spacing: 0.2em;
+  color: var(--rose);
+  font-size: 1.4rem;
+}
+.logo small {
+  display: block;
+  font-size: 0.55rem;
+  letter-spacing: 0.4em;
+  color: var(--dim);
+  margin-top: 0.2rem;
+}
+nav a {
+  color: var(--text);
+  text-decoration: none;
+  margin-left: 1.5rem;
+  font-size: 0.75rem;
+  letter-spacing: 0.15em;
+}
+nav a:hover { color: var(--rose); }
+
+.hero {
+  min-height: 85vh;
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  align-items: center;
+  padding: 4rem 5rem;
+  background: radial-gradient(ellipse at 70% 40%, rgba(50,15,30,0.5) 0%, transparent 60%);
+}
+.hero h1 {
+  font-family: 'Cinzel', serif;
+  font-size: 3.6rem;
+  font-weight: 400;
+  line-height: 1.05;
+  color: #f2e4ea;
+}
+.hero h1 span { color: var(--rose); }
+.hero-sub {
+  letter-spacing: 0.35em;
+  color: var(--rose);
+  font-size: 0.75rem;
+  margin-bottom: 1rem;
+}
+.hero p { max-width: 440px; color: var(--dim); margin: 1rem 0; }
+.hero-image {
+  height: 70vh;
+  background: url('lady-kaamos-valko.jpg') center/cover;
+  filter: grayscale(0.3) contrast(1.05) brightness(0.85);
+  border-radius: 2px;
+}
+
+.section {
+  max-width: 720px;
+  margin: 0 auto;
+  padding: 5rem 2rem;
+}
+.section h2 {
+  font-family: 'Cinzel', serif;
+  text-align: center;
+  letter-spacing: 0.3em;
+  font-size: 0.9rem;
+  color: var(--rose);
+  margin-bottom: 2rem;
+}
+.section p { color: var(--dim); margin-bottom: 1.2rem; }
+.quote {
+  font-family: 'Cormorant Garamond', serif;
+  font-style: italic;
+  color: var(--rose);
+  text-align: center;
+  margin: 2rem 0;
+  font-size: 1.15rem;
+}
+
+.gallery {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 1rem;
+  margin-top: 2rem;
+}
+.gallery img {
+  width: 100%;
+  border-radius: 2px;
+  filter: grayscale(0.2);
+}
+
+footer {
+  border-top: 1px solid var(--border);
+  padding: 2rem;
+  text-align: center;
+  color: var(--dim);
+  font-size: 0.8rem;
+}
+
+@media (max-width: 800px) {
+  .hero { grid-template-columns: 1fr; padding: 3rem 1.5rem; }
+  .hero-image { height: 40vh; order: -1; }
+  header { padding: 1rem 1.5rem; }
+  nav { display: none; }
+  .gallery { grid-template-columns: 1fr; }
+}
+</style>
+</head>
+<body>
+
+<header>
+  <div class="logo">
+    VALTIATAR KAAMOS
+    <small>SYVÄ PÄÄTY</small>
+  </div>
+  <nav>
+    <a href="#minä">MINÄ</a>
+    <a href="#kuvat">KUVAT</a>
+    <a href="#videot">VIDEOT</a>
+    <a href="#sessiot">SESSIOT</a>
+  </nav>
+</header>
+
+<section class="hero">
+  <div>
+    <div class="hero-sub">✦ KAIKKI PALJASTETAAN ✦</div>
+    <h1>SYVÄ<br>PÄÄTY<br><span>KAAMOS</span></h1>
+    <p>Olen Valtiatar Kaamos. Kuljin läpi helvetin ja nousin sen kuningattareksi. Ystäväni sanovat minua Paholaisen koskettamaksi. Hallitsen Kaamoksen Valtakuntaa, syvyyttä johon Valo ei paista. Täällä sinulla ei ole omaa tahtoa. Täällä sinä olet saastaa josta alan mieleni mukaan muokata kelvollista orjaa kunnes unohdat, että sinulla omaa tahtoa olikaan. Minä en silittää päätä enkä toteuttele toiveita. Valtakunnassani hypätään heti kivun ja nöyryytyksen syvään päätyyn.</p>
+  </div>
+  <div class="hero-image"></div>
+</section>
+
+<section class="section" id="minä">
+  <h2>MINÄ</h2>
+  <p>Kaamos ei kysy. Kaamos päättää. Täällä ei ole pehmeyttä, joka suojaa. On vain se, mitä minä haluan.</p>
+  <p class="quote">Sinä et ole enää sinä.<br>Olet se, minkä minä sinusta teen.</p>
+</section>
+
+<section class="section" id="kuvat">
+  <h2>KUVAT</h2>
+  <div class="gallery">
+    <img src="kaamos-vyo.jpg" alt="Kaamos">
+    <img src="kaamos-ruoska.jpg" alt="Kaamos">
+    <img src="kaamos-polvillaan.jpg" alt="Kaamos">
+    <img src="lady-kaamos-valko.jpg" alt="Kaamos">
+    <img src="kaamos-5049.jpg" alt="Kaamos">
+    <img src="kaamos-5171.jpg" alt="Kaamos">
+    <img src="kaamos-5174.jpg" alt="Kaamos">
+    <img src="kaamos-5176.jpg" alt="Kaamos">
+    <img src="kaamos-5182.jpg" alt="Kaamos">
+  </div>
+</section>
+
+<section class="section" id="videot">
+  <h2>VIDEOT</h2>
+  <p>Videot tulevat tähän. Lataa mp4-tiedostot repositoryyn ja lisää ne alle.</p>
+</section>
+
+<section class="section" id="sessiot">
+  <h2>SESSIOT</h2>
+  <p>Sessiot tulevat tähän. Kerro, mitä haluat näyttää.</p>
+</section>
+
+<footer>
+  VALTIATAR KAAMOS · SYVÄ PÄÄTY
+</footer>
+
+</body>
+</html>
